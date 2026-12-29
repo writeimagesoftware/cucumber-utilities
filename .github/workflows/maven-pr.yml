@@ -61,6 +61,7 @@ jobs:
         run: >
           ./mvnw -B
           org.sonarsource.scanner.maven:sonar-maven-plugin:5.9.0.7382:sonar
+          -Dsonar.region=us
           -Dsonar.organization=writeimagesoftware
           -Dsonar.projectKey=writeimagesoftware_cucumber-utilities
 
