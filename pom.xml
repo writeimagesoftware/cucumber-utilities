@@ -3,12 +3,12 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>com.writeimagesoftware</groupId>
-  <artifactId>cucumber-utils</artifactId>
+  <artifactId>cucumber-utilities</artifactId>
   <version>${revision}</version>
 
-  <name>cucumber-utils</name>
+  <name>cucumber-utilities</name>
   <description>Utilities for Cucumber tests</description>
-  <url>https://github.com/writeimagesoftware/cucumber-utils</url>
+  <url>https://github.com/writeimagesoftware/cucumber-utilities</url>
   <organization>
     <name>WriteImage Software</name>
     <url>https://writeimagesoftware.com</url>
@@ -26,8 +26,8 @@
     </developer>
   </developers>
   <scm>
-    <connection>scm:git:https://github.com/writeimagesoftware/cucumber-utils.git</connection>
-    <url>https://github.com/writeimagesoftware/cucumber-utils</url>
+    <connection>scm:git:https://github.com/writeimagesoftware/cucumber-utilities.git</connection>
+    <url>https://github.com/writeimagesoftware/cucumber-utilities</url>
   </scm>
 
   <properties>
@@ -140,7 +140,16 @@
         </plugin>
         <plugin>
           <artifactId>maven-compiler-plugin</artifactId>
-          <version>3.13.0</version>
+          <version>3.16.0</version>
+          <configuration>
+            <annotationProcessorPaths>
+              <path>
+                <groupId>org.projectlombok</groupId>
+                <artifactId>lombok</artifactId>
+                <version>1.18.48</version>
+              </path>
+            </annotationProcessorPaths>
+          </configuration>
         </plugin>
         <plugin>
           <artifactId>maven-surefire-plugin</artifactId>
@@ -152,7 +161,7 @@
         </plugin>
         <plugin>
           <artifactId>maven-install-plugin</artifactId>
-          <version>3.1.2</version>
+          <version>3.2.0</version>
         </plugin>
         <plugin>
           <artifactId>maven-deploy-plugin</artifactId>
@@ -187,19 +196,6 @@
             <pom>
               <sortPom/>
             </pom>
-          </configuration>
-        </plugin>
-        <plugin>
-          <groupId>org.apache.maven.plugins</groupId>
-          <artifactId>maven-compiler-plugin</artifactId>
-          <configuration>
-            <annotationProcessorPaths>
-              <path>
-                <groupId>org.projectlombok</groupId>
-                <artifactId>lombok</artifactId>
-                <version>1.18.48</version>
-              </path>
-            </annotationProcessorPaths>
           </configuration>
         </plugin>
       </plugins>

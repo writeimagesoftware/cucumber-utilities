@@ -51,7 +51,7 @@ jobs:
         if: github.event_name == 'push'
         uses: actions/upload-artifact@v7
         with:
-          name: cucumber-utils-${{ steps.version.outputs.version }}
+          name: cucumber-utilities-${{ steps.version.outputs.version }}
           path: target/*.jar
           
       - name: SonarQube analysis
@@ -61,8 +61,9 @@ jobs:
         run: >
           ./mvnw -B
           org.sonarsource.scanner.maven:sonar-maven-plugin:5.9.0.7382:sonar
+          -Dsonar.region=us
           -Dsonar.organization=writeimagesoftware
-          -Dsonar.projectKey=writeimagesoftware_cucumber-utils
+          -Dsonar.projectKey=writeimagesoftware_cucumber-utilities
 
   tag:
     needs: build
