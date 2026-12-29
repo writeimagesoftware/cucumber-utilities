@@ -264,6 +264,7 @@ public class ScenarioContext {
       throws InterruptedException {
     List<Future<Long>> results = getPerformanceTestResults();
     Assertions.assertNotNull(results, "No performance tests were executed");
+    @SuppressWarnings("squid:S2259")
     int executions = results.size();
     // add the test results to the context
     int passed = 0;
